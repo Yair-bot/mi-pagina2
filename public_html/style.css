@@ -1,0 +1,122 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* Página 1 - Portada */
+.pagina1 {
+    background: url('imagenes/fondo.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portada {
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+}
+
+.titulo-animado {
+    font-size: 2.5rem;
+    animation: fadeInDown 2s ease;
+}
+
+.subtitulo {
+    margin: 10px 0 30px;
+    font-size: 1.2rem;
+    animation: fadeInUp 2s ease;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #f4a261; /* naranja suave */
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #e76f51; /* naranja más fuerte */
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Página 2 - Timeline */
+.timeline {
+    background: #f7c59f; /* piel claro */
+    padding: 50px 20px;
+    text-align: center;
+}
+.momentos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.momento {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.momento:hover {
+    transform: scale(1.05);
+}
+.momento img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Razones */
+.razones {
+    background: #f4a261; /* naranja suave */
+    padding: 50px 20px;
+    text-align: center;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #e76f51; /* naranja fuerte */
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+/* Final */
+.final {
+    background: #f7c59f; /* piel claro */
+    padding: 50px 20px;
+    text-align: center;
+}
+.oculto {
+    display: none;
+}
+#sorpresa {
+    margin-top: 20px;
+}
